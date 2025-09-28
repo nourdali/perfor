@@ -1,0 +1,130 @@
+<div class="dashboard-container">
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>PerfEmpl</h2>
+    </div>
+    <nav class="sidebar-nav">
+      <ul>
+        <li>
+          <a routerLink="overview" routerLinkActive="active">
+            <i class="fas fa-chart-line"></i>
+            Overview
+          </a>
+        </li>
+        <li>
+          <a routerLink="employees" routerLinkActive="active">
+            <i class="fas fa-users"></i>
+            Employees
+          </a>
+        </li>
+        <li>
+          <a routerLink="tasks" routerLinkActive="active">
+            <i class="fas fa-tasks"></i>
+            Tasks
+          </a>
+        </li>
+        <li>
+          <a routerLink="performance" routerLinkActive="active">
+            <i class="fas fa-chart-bar"></i>
+            Performance
+          </a>
+        </li>
+        <li>
+          <a routerLink="voting" routerLinkActive="active">
+            <i class="fas fa-vote-yea"></i>
+            Weekly Voting
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header class="main-header">
+      <div class="header-search">
+        <input type="search" placeholder="Search...">
+      </div>
+      <div class="header-actions">
+        <button class="btn-icon notifications">
+          <i class="fas fa-bell"></i>
+          <span class="badge">3</span>
+        </button>
+        <div class="user-profile">
+          <img src="assets/default-avatar.png" alt="User avatar">
+          <span>Admin User</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-content">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="stat-details">
+            <h3>Total Employees</h3>
+            <p class="stat-number">150</p>
+            <p class="stat-change positive">+5% from last month</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-tasks"></i>
+          </div>
+          <div class="stat-details">
+            <h3>Active Tasks</h3>
+            <p class="stat-number">48</p>
+            <p class="stat-change">12 due this week</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="stat-details">
+            <h3>Avg Performance</h3>
+            <p class="stat-number">87%</p>
+            <p class="stat-change positive">+3% this quarter</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="stat-details">
+            <h3>Top Performers</h3>
+            <p class="stat-number">12</p>
+            <p class="stat-change">This month</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="charts-grid">
+        <div class="chart-card">
+          <h3>Performance Trends</h3>
+          <div class="chart-placeholder">
+            <!-- Chart will be added here -->
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <h3>Task Completion Rate</h3>
+          <div class="chart-placeholder">
+            <!-- Chart will be added here -->
+          </div>
+        </div>
+      </div>
+
+      <div class="recent-activity">
+        <h3>Recent Activity</h3>
+        <div class="activity-list">
+          <!-- Activity items will be dynamically added here -->
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
